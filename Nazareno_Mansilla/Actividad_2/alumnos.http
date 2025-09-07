@@ -1,0 +1,33 @@
+@url=http://localhost:3000/alumnos
+
+###Get de alumnos
+
+GET {{url}}
+
+###Agregar alumno
+
+POST {{url}}
+Content-Type: application/json
+
+{
+    "nombre": "Raul" ,
+    "nota1": 9,
+    "nota2": 8,
+    "nota3": 9
+}
+
+###PUT de alumno con id
+
+PUT {{url}}/2
+Content-Type: application/json
+
+{
+    "nombre": "Raul Medina de la Rosa" ,
+    "nota1": 8,
+    "nota2": 8,
+    "nota3": 8
+}
+
+
+
+
