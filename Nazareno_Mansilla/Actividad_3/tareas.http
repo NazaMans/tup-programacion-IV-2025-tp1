@@ -1,0 +1,57 @@
+@url=http://localhost:3000/tareas
+
+###Get de tareas
+
+GET {{url}}
+
+###GET con filtro
+
+GET {{url}}?estadoTarea=false
+
+###PUT tarea
+
+PUT {{url}}/2
+Content-Type: application/json
+
+{
+    "tarea": "almorzar",
+    "completado": true
+}
+
+
+###Agregar tarea 2
+POST {{url}}
+Content-Type: application/json
+
+{
+    "tarea": "almorzar",
+    "completado": false
+}
+###Agregar tarea 3
+POST {{url}}
+Content-Type: application/json
+
+{
+    "tarea": "cenar",
+    "completado": true
+}
+###Agregar tarea 4
+POST {{url}}
+Content-Type: application/json
+
+{
+    "tarea": "Hacer ejercicio", 
+    "completado": false
+}
+###Agregar tarea 5
+POST {{url}}
+Content-Type: application/json
+
+{
+    "tarea": "Cenar choripan",
+    "completado": false
+}
+
+
+
+
